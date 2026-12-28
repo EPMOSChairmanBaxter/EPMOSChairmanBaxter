@@ -1,29 +1,30 @@
 # Office of the Chairman
 
-**Jonathan Baxter III | EPMOS Collaboration**
+**Jonathan Baxter III**
 
-*Executive governance · Operational oversight · Strategic development*
+*Independent executive governance · Strategic advisory · Institutional development*
 
-The Office of the Chairman collaborates with EPMOS to support responsible technology development, secure AI systems, and disciplined operational execution.
+The Office of the Chairman is an independent executive governance and strategic advisory office focused on accountable organizational development, operational oversight, and responsible technology integration across industries. Engagements are carried out within their defined scope, authority, and responsibilities.
 
 ## Areas of focus
 
-- **AI governance and qualification** — accountability, clear authority, and evidence-based evaluation.
-- **Operational readiness** — coordinated access, verification, and responsible execution.
-- **Enterprise integration** — secure interoperability and governed technology adoption.
-- **Commercialization and institutional engagement** — strategic alignment, clear responsibilities, and sustainable collaboration.
+- **Executive governance and institutional development** — sound governance, clear accountability, and organizational alignment.
+- **Strategic advisory and commercialization** — effective planning, institutional engagement, and sustainable development.
+- **Operational oversight** — readiness, coordination, evidence-based decisions, and disciplined execution.
+- **Technology integration and AI governance** — secure interoperability, responsible adoption, and accountable evaluation.
 
 ## Working principles
 
 | Principle | Commitment |
 | --- | --- |
-| Authority | Work within documented permissions and approved objectives. |
-| Security | Protect confidential information and maintain appropriate access boundaries. |
+| Independence | Maintain objective judgment and distinct organizational identities. |
+| Authority | Work within documented permissions, defined responsibilities, and approved objectives. |
+| Confidentiality | Protect each organization’s information, intellectual property, and access boundaries. |
 | Accountability | Preserve accurate records, evidence, and decisions. |
-| Collaboration | Coordinate across teams with clarity and respect for defined responsibilities. |
+| Collaboration | Advance agreed objectives with clarity, professionalism, and respect. |
 
-## Connect
+## EPMOS collaboration
 
-This GitHub identity is dedicated to EPMOS collaboration. Internal projects and proprietary materials are maintained in their authorized environments.
+This account is dedicated to the Office of the Chairman’s collaboration with EPMOS. The Office maintains its independent identity and applies the same principles to each authorized engagement. Client-specific work remains in its designated environment.
 
-**[EPMOS website](https://epmos.tech)** · **[GATELESS EPMOS ORG](https://github.com/GATELESS-EPMOS-ORG)**
+**Collaboration partner:** [EPMOS](https://epmos.tech) · [GATELESS EPMOS ORG](https://github.com/GATELESS-EPMOS-ORG)
